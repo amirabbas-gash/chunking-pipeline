@@ -1,4 +1,4 @@
-```markdown
+
 # Document Processing and Indexing Pipeline
 
 This repository contains a Python-based pipeline for processing PDF documents, extracting and chunking text, generating embeddings and labels, and creating a searchable FAISS index. This is a common workflow for building a Retrieval-Augmented Generation (RAG) system.
@@ -107,4 +107,4 @@ Before running the pipeline, you need to update the configuration variables with
 
 -   **Libraries**: `faiss`, `sentence_transformers`, `numpy`
 -   **Process**: The script fetches all documents from the MongoDB collection. It then uses a `SentenceTransformer` model to generate embeddings for the text of each document. These embeddings are used to build a `faiss.IndexFlatL2` index, which is saved as `my_documents.faiss_index`. A corresponding `id_mapping.json` file is also created to link the FAISS index IDs back to the MongoDB document `_id`s.
-````
+
